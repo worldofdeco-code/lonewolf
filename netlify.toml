@@ -1,0 +1,13 @@
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  STRIPE_SECRET_KEY = "sk_test_dummy"
+  STRIPE_WEBHOOK_SECRET = "whsec_dummy"
+  FRONTEND_URL = "https://dummy.netlify.app"
+  RESEND_API_KEY = "re_dummy"
+  OWNER_EMAIL = "dummy@example.com"
+  VITE_GA_ID = "G-DUMMY"
+  VITE_META_PIXEL = "1234567890"
